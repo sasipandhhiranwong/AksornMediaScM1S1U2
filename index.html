@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>รวมวิดีโอและสื่อ 3 มิติ อจท. หน่วยของสิ่งมีชีวิต</title>
+<style>
+:root{--deep:#04352e;--green:#07584b;--teal:#0b8b73;--gold:#f0cc4f;--paper:#fffdf3;--ink:#15382f;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"TH Sarabun New","Noto Sans Thai","Tahoma",sans-serif;font-size:25px;line-height:1.65;color:var(--ink);
+  background:radial-gradient(circle at 15% 10%,rgba(255,255,255,.28),transparent 18%),radial-gradient(circle at 84% 18%,rgba(240,204,79,.24),transparent 23%),linear-gradient(135deg,#021f1b 0%,#06483e 36%,#0b8b73 66%,#032821 100%);
+  background-attachment:fixed;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.20;
+  background:repeating-linear-gradient(45deg,rgba(255,255,255,.10) 0 1px,transparent 1px 14px),linear-gradient(110deg,transparent 0 20%,rgba(255,255,255,.28) 24%,transparent 31%,transparent 72%,rgba(255,255,255,.20) 76%,transparent 82%);
+  mix-blend-mode:screen;
+}
+.wrap{width:min(1040px,94vw);margin:auto;padding:28px 0 70px}
+header{
+  text-align:center;color:white;padding:42px 28px;border-radius:30px;border:1px solid rgba(255,255,255,.34);
+  background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.06));
+  box-shadow:0 22px 60px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.25);
+}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.2;margin:.05em 0 .2em}
+.subtitle{font-size:clamp(24px,3vw,34px);margin:.35em 0 0}
+.card{
+  background:rgba(255,253,243,.97);border:1px solid rgba(255,255,255,.72);border-radius:28px;margin:22px 0;padding:26px;
+  box-shadow:0 18px 48px rgba(0,0,0,.22);
+}
+.note{border-left:8px solid var(--gold);padding:12px 16px;background:#fff8d7;border-radius:14px;font-size:24px}
+.links{display:grid;grid-template-columns:1fr;gap:18px}
+.linkbtn{
+  display:block;text-decoration:none;color:white;border-radius:24px;padding:24px 26px;
+  background:linear-gradient(135deg,#07584b,#0b8b73);border:1px solid rgba(255,255,255,.45);
+  box-shadow:0 12px 28px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.18);
+  transition:transform .15s ease, filter .15s ease;
+}
+.linkbtn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.linkbtn .num{display:inline-block;background:var(--gold);color:#17382f;font-weight:800;border-radius:999px;padding:4px 12px;margin-right:10px}
+.linkbtn .title{display:block;font-size:32px;font-weight:800;margin-bottom:8px}
+.linkbtn .url{display:block;font-size:22px;color:#ecfff7;word-break:break-word}
+.tools{position:fixed;right:16px;bottom:16px;display:flex;gap:10px;z-index:50;flex-wrap:wrap;justify-content:flex-end}
+button{border:0;border-radius:999px;padding:11px 18px;font-family:inherit;font-size:18px;font-weight:800;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.print{background:var(--gold);color:#18342e}.top{background:#effff8;color:#07584b}
+footer{color:white;text-align:center;padding:22px 0;font-size:20px}
+@media print{
+  body{background:white;color:black;font-size:18px}body::before,.tools{display:none}.wrap{width:100%;padding:0}
+  header,.card{box-shadow:none;border:1px solid #999;background:white;color:black}.linkbtn{background:white;color:black;border:1px solid #777;box-shadow:none}
+  .linkbtn .url{color:black}.linkbtn .num{border:1px solid #777}footer{color:black}
+}
+</style>
+</head>
+<body>
+<div class="tools">
+  <button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ ด้านบน</button>
+  <button class="print" onclick="window.print()">พิมพ์ / PDF</button>
+</div>
+
+<div class="wrap">
+<header>
+  <h1>รวมวิดีโอและสื่อ 3 มิติ<br>ของบริษัทอักษรเจริญทัศน์</h1>
+  <p class="subtitle">ซึ่งเกี่ยวข้องกับ หน่วยการเรียนรู้ที่ 2<br>“หน่วยของสิ่งมีชีวิต”</p>
+</header>
+
+<section class="card">
+  <p class="note">ใช้สำหรับให้นักเรียนสามเณรสแกนหรือกดลิงก์เพื่อศึกษาล่วงหน้า ทบทวนหลังเรียน หรือใช้ประกอบการจัดกิจกรรมในชั้นเรียน</p>
+</section>
+
+<section class="card">
+  <div class="links">
+    <a class="linkbtn" href="https://youtu.be/LBO_blg7Nc0" target="_blank" rel="noopener">
+      <span class="title"><span class="num">1</span>Youtube ส่วนประกอบของกล้องจุลทรรศน์</span>
+      <span class="url">https://youtu.be/LBO_blg7Nc0</span>
+    </a>
+    <a class="linkbtn" href="https://www.aksorn.com/interactive3D/i700101" target="_blank" rel="noopener">
+      <span class="title"><span class="num">2</span>ภาพ 3D กล้องจุลทรรศน์</span>
+      <span class="url">https://www.aksorn.com/interactive3D/i700101</span>
+    </a>
+    <a class="linkbtn" href="https://www.aksorn.com/interactive3D/i700113" target="_blank" rel="noopener">
+      <span class="title"><span class="num">3</span>ภาพ 3D เซลล์พืช</span>
+      <span class="url">https://www.aksorn.com/interactive3D/i700113</span>
+    </a>
+    <a class="linkbtn" href="https://www.aksorn.com/interactive3D/i700144" target="_blank" rel="noopener">
+      <span class="title"><span class="num">4</span>ภาพ 3D เซลล์ร่างกายของสัตว์ (โซมาติกเซลล์)</span>
+      <span class="url">https://www.aksorn.com/interactive3D/i700144</span>
+    </a>
+    <a class="linkbtn" href="https://youtu.be/cZDRDvVijJs" target="_blank" rel="noopener">
+      <span class="title"><span class="num">5</span>Youtube การลำเลียงสารเข้าและออกจากเซลล์</span>
+      <span class="url">https://youtu.be/cZDRDvVijJs</span>
+    </a>
+  </div>
+</section>
+
+<footer>จัดทำเพื่อประกอบหน่วยการเรียนรู้ที่ 2 เรื่อง หน่วยของสิ่งมีชีวิต</footer>
+</div>
+</body>
+</html>
